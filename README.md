@@ -5,6 +5,8 @@
 
 Foglight reads your PDF, PowerPoint or Word files (or a YouTube video with captions) and builds short quiz levels from them. Every question points back to the exact sentence it came from, so you can always check it against your own material. Cards you get wrong come back for review right before you'd forget them.
 
+**More of my projects** — free browser games, a backtest overfit checker, and the KeJi lecture-notes extension: https://sampledexe.vercel.app/
+
 - **Free, no account.** You use your own AI key (free options available); your files are not sent to any Foglight server.
 - **Windows and Mac** desktop app, English and Chinese interface.
 - This repository only hosts the installers and the auto-update feed. The source code is private.
